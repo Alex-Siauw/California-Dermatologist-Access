@@ -29,9 +29,9 @@ How does the number of dermatologists per resident vary across California's 58 c
 
 ## Limitations
 
-- **Association not causation.** Population density, nearby medical centers, and other factors could explain part of the pattern.
+- **Association not causation.** Population density, nearby medical centers, and other factors could sway the results.
 - **Some dermatologists aren't counted.** The data covers non-federal MDs, so it leaves out DOs and federally employed physicians.
-- **Small sample.** With just 58 counties, a few unusual ones can noticeably change the estimate.
+- **Small sample.** With just 58 counties, a few unusual ones can change the estimate.
 
 
 **Built with:** Python, pandas, NumPy, SciPy, statsmodels, matplotlib
