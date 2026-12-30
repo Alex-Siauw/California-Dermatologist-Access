@@ -7,7 +7,7 @@ How does the number of dermatologists per resident vary across California's 58 c
 ## Key findings
 
 - Each $10,000 increase in county median household income was associated with **1.26 more dermatologists per 100,000 residents** (R² = 0.615, p < 0.001, n = 58).
-- San Francisco (17.9), San Mateo (16.9), and Marin (16.5) had the most dermatologists per 100,000 residents.
+- San Francisco (17.9), San Mateo (16.9), and Marin (16.5) had the most dermatologists per 100,000 residents, about twice as many as the next highest, which was Orange County (8.0).
 
 ![Scatterplot of median household income and dermatologists per 100,000 residents, with a fitted line](income_vs_dermatologists.png)
 
@@ -26,12 +26,11 @@ How does the number of dermatologists per resident vary across California's 58 c
 2. Merged dermatologist counts, population, and median household income by county.
 3. Calculated dermatologists per 100,000 residents.
 4. Measured the relationship with income using Pearson correlation (r = 0.784) and linear regression.
-5. Re-ran the regression without the three highest-density counties.
 
 ## Limitations
 
-- Population density, nearby medical centers, and other factors could sway the results.
-- Some dermatologists aren't counted.The data covers non-federal MDs, so it leaves out DOs and federally employed physicians.
+- Population density, nearby medical centers, and other factors could sway the results. This shows an association, not causation.
+- Some dermatologists aren't counted. The data covers non-federal MDs, so it leaves out DOs and federally employed physicians.
 - Small sample. With just 58 counties, a few unusual ones can change the estimate.
 
 
